@@ -36,6 +36,11 @@ p, blockquote, ul, ol, dl, table, pre {
   margin: 15px 0;
 }
 
+p {
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
 /* HEADERS
 =============================================================================*/
 
@@ -172,7 +177,8 @@ pre, code, tt {
 code, tt {
   margin: 0 0px;
   padding: 0px 0px;
-  white-space: nowrap;
+  white-space: pre-wrap;
+  word-break: break-all;
   border: 1px solid #eaeaea;
   background-color: #f8f8f8;
   border-radius: 3px;
@@ -181,7 +187,8 @@ code, tt {
 pre>code {
   margin: 0;
   padding: 0;
-  white-space: pre;
+  white-space: pre-wrap;
+  word-break: break-all;
   border: none;
   background: transparent;
 }
@@ -194,6 +201,8 @@ pre {
   overflow: auto;
   padding: 6px 10px;
   border-radius: 3px;
+  white-space: pre-wrap;
+  word-break: break-all;
 }
 
 pre code, pre tt {
@@ -258,10 +267,20 @@ table th {
 }
 
 table th, table td {
-  border: 1px sol
+  border: 1px solid #ccc;
+  padding: 6px 13px;
+}
+
+table tr {
+  border-top: 1px solid #ccc;
+  background-color: #fff;
+}
+
+table tr:nth-child(2n) {
+  background-color: #f8f8f8;
 }
 
 img {
- max-width: 100%; 
- height: auto;
+  max-width: 100%;
+  height: auto;
 }
